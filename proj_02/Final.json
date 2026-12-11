@@ -1,0 +1,965 @@
+[
+    {
+        "username": "techie_koramangala",
+        "posts": 420,
+        "followers": 9800,
+        "following": 310,
+        "name": "Arjun M.",
+        "type": "Software Engineer",
+        "bio": "💻 Full-stack @ SaaS startup\n☕ Working from cafes in Koramangala\ngithub.com/arjunmakes"
+    },
+    {
+        "username": "blrcoder_girl",
+        "posts": 150,
+        "followers": 6300,
+        "following": 120,
+        "name": "Riya Codes",
+        "type": "Tech Creator",
+        "bio": "👩‍💻 Python | ML | Roadmaps\n🎥 Coding Reels + Daily Motivation\nlinktr.ee/riyacodes"
+    },
+    {
+        "username": "hsr_startup_stories",
+        "posts": 980,
+        "followers": 22400,
+        "following": 95000,
+        "name": "Startup Stories HSR",
+        "type": "Media",
+        "bio": "🚀 Interviews with Bangalore founders\n🎙️ Weekly startup breakdowns\nhsrstartupstories.com"
+    },
+    {
+        "username": "cloud_dev_blr",
+        "posts": 210,
+        "followers": 4500,
+        "following": 60,
+        "name": "Naveen DevOps",
+        "type": "Engineer",
+        "bio": "☁️ AWS | Docker | K8s\n📍 Sarjapur\ngithub.com/naveencloud"
+    },
+    {
+        "username": "koramangala_coffee_lover",
+        "posts": 300,
+        "followers": 7900,
+        "following": 180,
+        "name": "Sana B.",
+        "type": "Cafe Explorer",
+        "bio": "☕ Reviewing Bangalore’s hidden coffee spots\n📍 Koramangala\nyoutube.com/@sanacafehunter"
+    },
+    {
+        "username": "ai_bangalore_news",
+        "posts": 1340,
+        "followers": 38000,
+        "following": 200000,
+        "name": "AI Bangalore",
+        "type": "Media",
+        "bio": "🤖 Daily AI news from India\n📢 Startup & research updates\naibanglore.ai/news"
+    },
+    {
+        "username": "techfounder_india",
+        "posts": 210,
+        "followers": 19000,
+        "following": 450000,
+        "name": "Dev Patel",
+        "type": "Founder",
+        "bio": "⚡ Building SaaS in Fintech\n📍 Indiranagar\ndevpatel.io"
+    },
+    {
+        "username": "coder_on_orr",
+        "posts": 65,
+        "followers": 1900,
+        "following": 70,
+        "name": "Sriram",
+        "type": "Backend Developer",
+        "bio": "🐍 Python | FastAPI enthusiast\n🌧️ Surviving ORR traffic\ngithub.com/sriramworks"
+    },
+    {
+        "username": "blrdatascience_daily",
+        "posts": 540,
+        "followers": 15100,
+        "following": 150000,
+        "name": "Bangalore DS Daily",
+        "type": "Media",
+        "bio": "📊 Data + AI + ML\n👩‍🏫 Tutorials | Job alerts\nblrdatascience.in"
+    },
+    {
+        "username": "frontend_with_megha",
+        "posts": 175,
+        "followers": 8200,
+        "following": 95,
+        "name": "Megha Gupta",
+        "type": "Frontend Dev",
+        "bio": "🎨 React | Next.js | UI Tips\n🌸 Bengaluru\nmeghacodes.dev"
+    },
+    {
+        "username": "cubbonpark_runner",
+        "posts": 95,
+        "followers": 1500,
+        "following": 40,
+        "name": "Aman",
+        "type": "Lifestyle",
+        "bio": "🏃 Running after coding\n📍 Cubbon Park\nstrava.com/amanrunning"
+    },
+    {
+        "username": "indiranagar_food_maps",
+        "posts": 600,
+        "followers": 12300,
+        "following": 155000,
+        "name": "Food Maps BLR",
+        "type": "Food & Drink",
+        "bio": "🍜 Maps of best places around Indiranagar\n📍 Bangalore\nfoodmapsblr.com"
+    },
+    {
+        "username": "python_blr_jobs",
+        "posts": 1200,
+        "followers": 21000,
+        "following": 18000,
+        "name": "Python Jobs BLR",
+        "type": "Community",
+        "bio": "💼 Python/ML/AI jobs daily\n📍 Bengaluru\npythonblr.jobs"
+    },
+    {
+        "username": "sarjapur_coder",
+        "posts": 143,
+        "followers": 3200,
+        "following": 52,
+        "name": "Roshan",
+        "type": "Full-stack Dev",
+        "bio": "🧑‍💻 MERN | DevTools\nCurrently debugging from Sarjapur\nroshancodes.dev"
+    },
+    {
+        "username": "open_source_blr",
+        "posts": 300,
+        "followers": 9100,
+        "following": 78,
+        "name": "BLR Open Source",
+        "type": "Community",
+        "bio": "🌐 Meetups | Talks | OSS\ngithub.com/blropensource"
+    },
+    {
+        "username": "techwalk_blr",
+        "posts": 430,
+        "followers": 11000,
+        "following": 320000,
+        "name": "Tech Walk Bangalore",
+        "type": "Media",
+        "bio": "🚶 Exploring tech parks & cafes\n📍 Ecoworld | Manyata | Bagmane\ntechwalkblr.com"
+    },
+    {
+        "username": "itpl_daily",
+        "posts": 590,
+        "followers": 14200,
+        "following": 210000,
+        "name": "ITPL Daily",
+        "type": "Blog",
+        "bio": "🏢 Inside Whitefield Tech Life\n🚌 Bus stand stories included\nmedium.com/@itpldaily"
+    },
+    {
+        "username": "react_native_blr",
+        "posts": 220,
+        "followers": 4700,
+        "following": 60,
+        "name": "RN Bangalore",
+        "type": "Community",
+        "bio": "📱 React Native Tips | Meetups\nrnblr.dev"
+    },
+    {
+        "username": "founder_doodles",
+        "posts": 80,
+        "followers": 2300,
+        "following": 20,
+        "name": "Kushal",
+        "type": "Artist + Coder",
+        "bio": "✏️ Startup doodles\n💻 YC fanboy\nkushaldraws.com"
+    },
+    {
+        "username": "blrproductmanager",
+        "posts": 160,
+        "followers": 6800,
+        "following": 110,
+        "name": "Sanya | PM",
+        "type": "Product Manager",
+        "bio": "📍 Koramangala\n🔍 Breaking down apps\nsanyapm.com"
+    },
+    {
+        "username": "machinelearning_blr",
+        "posts": 490,
+        "followers": 17800,
+        "following": 140000,
+        "name": "ML Bangalore",
+        "type": "Community",
+        "bio": "🤖 Workshops | Resources\nmlblr.in"
+    },
+    {
+        "username": "bengaluru_startup_recruiter",
+        "posts": 135,
+        "followers": 5900,
+        "following": 300,
+        "name": "Ankita HR",
+        "type": "Recruiter",
+        "bio": "🦄 Hiring for early-stage startups\n📍 Indiranagar\nankitarecruits.in"
+    },
+    {
+        "username": "coffeeandcode_blr",
+        "posts": 77,
+        "followers": 1400,
+        "following": 44,
+        "name": "Aditya",
+        "type": "Developer",
+        "bio": "☕ Coffee + VSCode = Happiness\n📍 HSR\ngithub.com/coffeeandcodeblr"
+    },
+    {
+        "username": "uiux_blr_design",
+        "posts": 210,
+        "followers": 9500,
+        "following": 130,
+        "name": "UI/UX Bangalore",
+        "type": "Design",
+        "bio": "🎨 Case studies, tips, mock UI\nuiuxblr.design"
+    },
+    {
+        "username": "whitefield_cafe_explorer",
+        "posts": 480,
+        "followers": 7600,
+        "following": 250,
+        "name": "Radhika",
+        "type": "Cafe Nerd",
+        "bio": "☕ Whitefield cafes & reading corners\n📘 Book recs\ninstareadsblr.com"
+    },
+    {
+        "username": "jslover_bangalore",
+        "posts": 120,
+        "followers": 3800,
+        "following": 32,
+        "name": "Jatin Codes",
+        "type": "Engineer",
+        "bio": "⚡ JavaScript everything\n📍 MG Road\ngithub.com/jatincodesjs"
+    },
+    {
+        "username": "blrautotechtalk",
+        "posts": 310,
+        "followers": 8400,
+        "following": 260,
+        "name": "AutoTech BLR",
+        "type": "Media",
+        "bio": "🚗 EVs | Autonomous | Mobility\n📍 Bengaluru\nautotechblr.com"
+    },
+    {
+        "username": "deeptech_india",
+        "posts": 900,
+        "followers": 24000,
+        "following": 290000,
+        "name": "DeepTech India",
+        "type": "Media",
+        "bio": "🛠️ Indian AI + Robotics + Chips\ndeeptechindia.ai"
+    },
+    {
+        "username": "startupdating_blr",
+        "posts": 140,
+        "followers": 5000,
+        "following": 40,
+        "name": "Startup Dating",
+        "type": "Blog",
+        "bio": "💔 Founders + Investors = Drama\n📍 HSR\nmedium.com/startupdatingblr"
+    },
+    {
+        "username": "codingkannadiga",
+        "posts": 190,
+        "followers": 7200,
+        "following": 150,
+        "name": "Praveen",
+        "type": "Tech Creator",
+        "bio": "💻 Python + Kannada Tutorials\nyoutube.com/@codingkannadiga"
+    },
+    {
+        "username": "koramangala_hustlers",
+        "posts": 800,
+        "followers": 18700,
+        "following": 300000,
+        "name": "Koramangala Hustlers",
+        "type": "Lifestyle",
+        "bio": "💼 Startups, events, coworks\nkorahustlers.com"
+    },
+    {
+        "username": "mlops_blr",
+        "posts": 210,
+        "followers": 6400,
+        "following": 70,
+        "name": "MLOps Bangalore",
+        "type": "Community",
+        "bio": "🛠️ ML infra | Deployments\nmlopsblr.in"
+    },
+    {
+        "username": "producthunt_blr",
+        "posts": 340,
+        "followers": 10500,
+        "following": 190000,
+        "name": "Product Hunt BLR",
+        "type": "Media",
+        "bio": "🚀 New launches from Indian builders\nproducthuntblr.com"
+    },
+    {
+        "username": "ai_research_india",
+        "posts": 170,
+        "followers": 8800,
+        "following": 60,
+        "name": "AI Research India",
+        "type": "Education",
+        "bio": "📄 Papers, datasets, repos\nairesearchindia.org"
+    },
+    {
+        "username": "fullstack_dev_anjali",
+        "posts": 90,
+        "followers": 2100,
+        "following": 35,
+        "name": "Anjali",
+        "type": "Developer",
+        "bio": "🌈 Full-stack tutorials\n📍 BTM Layout\nanjalicodes.tech"
+    },
+    {
+        "username": "bangalorebikecoder",
+        "posts": 60,
+        "followers": 1300,
+        "following": 30,
+        "name": "Vijay",
+        "type": "Coder",
+        "bio": "🚴 Cycling to office, coding after\n📍 Bellandur\nstrava.com/vijayblr"
+    },
+    {
+        "username": "codewithchai_blr",
+        "posts": 110,
+        "followers": 3400,
+        "following": 50,
+        "name": "Chai + Code",
+        "type": "Lifestyle",
+        "bio": "☕ Chai spots + dev stories\nchaiandcode.com"
+    },
+    {
+        "username": "indiranagar_startuplab",
+        "posts": 220,
+        "followers": 12000,
+        "following": 160000,
+        "name": "Startup Lab",
+        "type": "Community",
+        "bio": "🧪 Experiments with early-stage founders\nindiranagarstartuplab.com"
+    },
+    {
+        "username": "pythonforkids_blr",
+        "posts": 95,
+        "followers": 2700,
+        "following": 22,
+        "name": "Python Kids BLR",
+        "type": "Education",
+        "bio": "👶 Coding classes for kids\npythonforkidsblr.in"
+    },
+    {
+        "username": "devrel_blr",
+        "posts": 180,
+        "followers": 7900,
+        "following": 70,
+        "name": "DevRel Bangalore",
+        "type": "Community",
+        "bio": "🎤 Talks | Dev advocacy | Tools\ndevrelblr.org"
+    },
+    {
+        "username": "techpark_memes",
+        "posts": 350,
+        "followers": 16000,
+        "following": 250000,
+        "name": "Tech Park Memes",
+        "type": "Comedy",
+        "bio": "😂 Jokes from Ecospace, Manyata & more\nbit.ly/techparkmemes"
+    },
+    {
+        "username": "hsr_designstudio",
+        "posts": 400,
+        "followers": 9400,
+        "following": 280,
+        "name": "HSR Design Studio",
+        "type": "Design",
+        "bio": "🖌️ Freelance UI/UX\n📍 HSR\nhsrdesignstudio.in"
+    },
+    {
+        "username": "kaggler_blr",
+        "posts": 130,
+        "followers": 4200,
+        "following": 40,
+        "name": "Kaggle Bangalore",
+        "type": "Data Science",
+        "bio": "📊 Competitions, kernels\nkagglerblr.com"
+    },
+    {
+        "username": "datascience_rider",
+        "posts": 75,
+        "followers": 1600,
+        "following": 33,
+        "name": "Naman",
+        "type": "Data Scientist",
+        "bio": "🏍️ Rides + ML\n📍 Indiranagar\nnamanml.dev"
+    },
+    {
+        "username": "bootcamp_blr",
+        "posts": 310,
+        "followers": 8600,
+        "following": 80,
+        "name": "Bangalore Bootcamp",
+        "type": "Education",
+        "bio": "👩‍💻 Coding bootcamps & workshops\nbootcampblr.in"
+    },
+    {
+        "username": "buildinpublic_blr",
+        "posts": 270,
+        "followers": 6200,
+        "following": 50,
+        "name": "Build in Public BLR",
+        "type": "Community",
+        "bio": "📈 Indie hackers & SaaS founders\nbuildinpublicblr.com"
+    },
+    {
+        "username": "intaglobal",
+        "posts": 1946,
+        "followers": 6851,
+        "following": 262,
+        "name": "INTA",
+        "type": "Nonprofit organization",
+        "bio": "The association of ™ professionals.\ninta.campsite.bio"
+    },
+    {
+        "username": "_anujsinghal",
+        "posts": 1785,
+        "followers": 681000,
+        "following": 248000,
+        "name": "Anuj Singhal",
+        "type": "Digital creator",
+        "bio": "Managing Editor, CNBC-Awaaz. Most trusted and followed biz anchor in India\nLet’s talk about finance and life\nContact: Singhalanuj1010@gmail.com\nhindi.cnbctv18.com/market-gurukul"
+    },
+    {
+        "username": "code_flare",
+        "posts": 165,
+        "followers": 216,
+        "following": 10,
+        "name": "The Journey Notebook | Travel | Food Blogger",
+        "type": "Blogger",
+        "bio": "📍 Exploring places & phases of life 🌍\n.\n🍵 From chai breaks to flight takes ✈️\n.\n💫 Travel | Food | Daily life 🌸\nyoutube.com/@thejourneynotebook?si=Z1lPUAl-cPgHAP_a"
+    },
+    {
+        "username": "bangalore_tech_bro",
+        "posts": 402,
+        "followers": 12500,
+        "following": 890000,
+        "name": "Rahul | HSR Hustler",
+        "type": "Entrepreneur",
+        "bio": "🚀 Building the next Unicorn in Fintech\n☕ 3rd Wave Coffee addict\n💻 Python | React | AI\n📍 HSR Layout, BLR\nlinktr.ee/rahulbuilds"
+    },
+    {
+        "username": "silkboard_survivor",
+        "posts": 55,
+        "followers": 1200,
+        "following": 50,
+        "name": "Priya D.",
+        "type": "Public Figure",
+        "bio": "🚦 Stuck in traffic since 2019\n🌧️ Loving the Bangalore weather, hating the cabs\n🐍 Data Scientist by day, meme maker by night\n📍 ORR\nbit.ly/my-traffic-rants"
+    },
+    {
+        "username": "startuphub_blr",
+        "posts": 2300,
+        "followers": 45000,
+        "following": 120000,
+        "name": "Startup Hub Bangalore",
+        "type": "Media",
+        "bio": "🦄 News from the Silicon Valley of India\n📢 Funding alerts, Hiring trends, and Drama\n📩 DM for features\nstartuphub.blr/newsletter"
+    },
+    {
+        "username": "foodie_in_kora",
+        "posts": 890,
+        "followers": 5600,
+        "following": 400,
+        "name": "Sneha | Bangalore Eats",
+        "type": "Food & Drink",
+        "bio": "Aagrah to Truffles 🍔\nExploring Koramangala's cafe culture ☕\nDM for collabs\nhttps://www.google.com/search?q=zomato.com/users/sneha123"
+    },
+    {
+        "username": "venture_vikram",
+        "posts": 120,
+        "followers": 30000,
+        "following": 500000,
+        "name": "Vikram | Angel Investor",
+        "type": "Investor",
+        "bio": "💸 Helping founders go 0 to 1\nEx-Google, Ex-Amazon\nInvesting in DeepTech & AI\n📍 Indiranagar\nvikram.vc/pitch-deck"
+    },
+    {
+        "username": "python_meetup_blr",
+        "posts": 60,
+        "followers": 3400,
+        "following": 10,
+        "name": "PyBangalore Community",
+        "type": "Community",
+        "bio": "🐍 Weekly meetups for Pythonistas\n📍 Cubbon Park | Sundays 4 PM\nCoding + Coffee + Community\nhttps://www.google.com/search?q=meetup.com/pybangalore"
+    },
+    {
+        "username": "indiranagar_gossip",
+        "posts": 300,
+        "followers": 8900,
+        "following": 20,
+        "name": "Indiranagar Spy",
+        "type": "Personal Blog",
+        "bio": "Not just about 100ft Road 🤫\nSpilling tea on the best brunches and worst landlords\nBengaluru\nhttps://www.google.com/search?q=medium.com/%40indiranagarspy"
+    },
+    {
+        "username": "techtrail_blr",
+        "posts": 340,
+        "followers": 9100,
+        "following": 210,
+        "name": "Tech Trail Bangalore",
+        "type": "Media",
+        "bio": "🚀 Startup scoops & tech tales\n💡 Covering Koramangala, HSR & Indiranagar\n📍 BLR\nlinktr.ee/techtrailblr"
+    },
+    {
+        "username": "koramangala_coder",
+        "posts": 120,
+        "followers": 2800,
+        "following": 95,
+        "name": "Kora Coder",
+        "type": "Personal Blog",
+        "bio": "💻 Daily coding challenges\n☕ Cafe-hopping + LeetCode\n📍 Koramangala\n[https://www.google.com/search?q=koramangala+coder](https://www.google.com/search?q=koramangala+coder)"
+    },
+    {
+        "username": "blrcowork_chronicles",
+        "posts": 480,
+        "followers": 6700,
+        "following": 180,
+        "name": "Cowork Chronicles BLR",
+        "type": "Community",
+        "bio": "🏢 Exploring coworking spaces\n👨‍💻 For freelancers & founders\n📍 Bellandur\nbit.ly/cowork-chronicles"
+    },
+    {
+        "username": "devhub_koramangala",
+        "posts": 210,
+        "followers": 4500,
+        "following": 60,
+        "name": "DevHub Koramangala",
+        "type": "Community",
+        "bio": "👨‍💻 Nightly coding jams\n📚 React | Python | AI\n📍 Koramangala 5th Block\n[https://www.google.com/search?q=devhub+koramangala](https://www.google.com/search?q=devhub+koramangala)"
+    },
+    {
+        "username": "ai_bengaluru",
+        "posts": 150,
+        "followers": 15200,
+        "following": 140000,
+        "name": "AI Bengaluru",
+        "type": "Tech",
+        "bio": "🤖 AI trends, events & demos\n📍 BLR\nai-blr.tech"
+    },
+    {
+        "username": "frontend_blr",
+        "posts": 95,
+        "followers": 3900,
+        "following": 30,
+        "name": "Frontend BLR",
+        "type": "Community",
+        "bio": "🎨 UI/UX | Web Dev | Tailwind\n📍 Indiranagar\n[https://www.google.com/search?q=frontendblr](https://www.google.com/search?q=frontendblr)"
+    },
+    {
+        "username": "hsr_startup_stories",
+        "posts": 600,
+        "followers": 22000,
+        "following": 300000,
+        "name": "HSR Startup Stories",
+        "type": "Media",
+        "bio": "🦄 Founder journeys from HSR\n📍 BLR\nhsrstartups.in"
+    },
+    {
+        "username": "python_wallah_blr",
+        "posts": 80,
+        "followers": 1700,
+        "following": 40,
+        "name": "Python Wallah BLR",
+        "type": "Educator",
+        "bio": "🐍 Python tips daily\n📍 BTM Layout\npythonwallah.in"
+    },
+    {
+        "username": "btm_dev_cafe",
+        "posts": 140,
+        "followers": 2200,
+        "following": 120,
+        "name": "Dev Café BTM",
+        "type": "Community",
+        "bio": "☕ Coffee + Code sessions\n📍 BTM Layout\nlinktr.ee/btmdevcafe"
+    },
+    {
+        "username": "blrautomation_club",
+        "posts": 90,
+        "followers": 5800,
+        "following": 65,
+        "name": "Automation Club BLR",
+        "type": "Community",
+        "bio": "🛠️ RPA | Python Scripts | AI\n📍 KR Puram\n[https://www.google.com/search?q=blrautomationclub](https://www.google.com/search?q=blrautomationclub)"
+    },
+    {
+        "username": "coding_koramangala",
+        "posts": 70,
+        "followers": 1350,
+        "following": 15,
+        "name": "Coding Koramangala",
+        "type": "Community",
+        "bio": "👨‍💻 Weekly coding walks\n📍 Koramangala\nbit.ly/coding-kormangala"
+    },
+    {
+        "username": "devlife_bangalore",
+        "posts": 430,
+        "followers": 18000,
+        "following": 450000,
+        "name": "DevLife Bangalore",
+        "type": "Blog",
+        "bio": "💼 Life of BLR developers\n☕ Cafes, layoffs & chai\ndevlifeblr.medium.com"
+    },
+    {
+        "username": "cloud_blr",
+        "posts": 160,
+        "followers": 9400,
+        "following": 210,
+        "name": "Cloud BLR",
+        "type": "Tech",
+        "bio": "☁️ Cloud + DevOps content\n📍 Electronic City\ncloudblr.dev"
+    },
+    {
+        "username": "electroniccity_coder",
+        "posts": 100,
+        "followers": 3100,
+        "following": 55,
+        "name": "ECity Coder",
+        "type": "Personal Blog",
+        "bio": "💻 Python backend dev\n📍 E-city Phase 1\n[https://www.google.com/search?q=ecity+coder](https://www.google.com/search?q=ecity+coder)"
+    },
+    {
+        "username": "bangalore_datascience_club",
+        "posts": 240,
+        "followers": 12700,
+        "following": 110000,
+        "name": "BLR Data Science Club",
+        "type": "Community",
+        "bio": "📊 ML sessions + Kaggle nights\n📍 MG Road WeWork\ndatascienceblr.club"
+    },
+    {
+        "username": "blrmobiledevs",
+        "posts": 130,
+        "followers": 4200,
+        "following": 80,
+        "name": "BLR Mobile Devs",
+        "type": "Community",
+        "bio": "📱 Flutter | React Native\n📍 Indiranagar\n[https://www.google.com/search?q=blrmobiledevs](https://www.google.com/search?q=blrmobiledevs)"
+    },
+    {
+        "username": "react_bangalore",
+        "posts": 300,
+        "followers": 14000,
+        "following": 200000,
+        "name": "React Bangalore",
+        "type": "Community",
+        "bio": "⚛️ React meetups & workshops\n📍 BLR\nreactblr.dev"
+    },
+    {
+        "username": "devs_of_whitefield",
+        "posts": 190,
+        "followers": 6600,
+        "following": 150,
+        "name": "Whitefield Devs",
+        "type": "Community",
+        "bio": "💻 Tech + productivity\n📍 Whitefield\nwhitefielddevs.in"
+    },
+    {
+        "username": "indiranagar_debugger",
+        "posts": 75,
+        "followers": 2000,
+        "following": 30,
+        "name": "Indiranagar Debugger",
+        "type": "Blog",
+        "bio": "🐞 Debugging life & code\n📍 Indiranagar\nbit.ly/indiranagar-debugger"
+    },
+    {
+        "username": "koramangala_ai_meet",
+        "posts": 85,
+        "followers": 7400,
+        "following": 22,
+        "name": "Kora AI Meet",
+        "type": "Community",
+        "bio": "🤖 AI jam sessions\n📍 Koramangala 1st Block\nkora-ai.club"
+    },
+    {
+        "username": "blrit_guy",
+        "posts": 230,
+        "followers": 5300,
+        "following": 200,
+        "name": "BLR IT Guy",
+        "type": "Public Figure",
+        "bio": "💼 Big Tech employee life\n📍 Manyata Tech Park\n[https://www.google.com/search?q=blr+it+guy](https://www.google.com/search?q=blr+it+guy)"
+    },
+    {
+        "username": "startup_grind_bangalore",
+        "posts": 1100,
+        "followers": 38000,
+        "following": 420000,
+        "name": "Startup Grind Bangalore",
+        "type": "Community",
+        "bio": "🔥 Founder wisdom + events\n📍 BLR\nstartupgrind.com/bangalore"
+    },
+    {
+        "username": "coding_in_indiranagar",
+        "posts": 60,
+        "followers": 1100,
+        "following": 25,
+        "name": "Coding in Indiranagar",
+        "type": "Personal Blog",
+        "bio": "👨‍💻 Python & JS notes\n📍 100ft Road\nbit.ly/coding-indiranagar"
+    },
+    {
+        "username": "devwalk_blr",
+        "posts": 50,
+        "followers": 900,
+        "following": 15,
+        "name": "Dev Walk BLR",
+        "type": "Community",
+        "bio": "🚶‍♂️ Walk + talk tech\n📍 Lalbagh\ndevwalk.in"
+    },
+    {
+        "username": "bellandur_bug_hunter",
+        "posts": 110,
+        "followers": 3900,
+        "following": 75,
+        "name": "Bellandur Bug Hunter",
+        "type": "Blog",
+        "bio": "🐛 QA life in BLR\n📍 Bellandur\ntinyurl.com/bughunterblr"
+    },
+    {
+        "username": "blrcoders_space",
+        "posts": 340,
+        "followers": 25000,
+        "following": 300000,
+        "name": "BLR Coders Space",
+        "type": "Community",
+        "bio": "👨‍💻 Coding news, memes\n📍 BLR\nblrcoders.space"
+    },
+    {
+        "username": "nextjs_blr",
+        "posts": 45,
+        "followers": 2300,
+        "following": 40,
+        "name": "Next.js Bangalore",
+        "type": "Community",
+        "bio": "⚡ Modern web dev meetups\n📍 MG Road\nnextjsblr.dev"
+    },
+    {
+        "username": "techpark_musings",
+        "posts": 130,
+        "followers": 6000,
+        "following": 100,
+        "name": "Tech Park Musings",
+        "type": "Blog",
+        "bio": "🏢 Manyata | EcoSpace | Bagmane\n📍 Bangalore\nmedium.com/@techparkmusings"
+    },
+    {
+        "username": "koramangala_freelancers",
+        "posts": 200,
+        "followers": 4000,
+        "following": 70,
+        "name": "Koramangala Freelancers",
+        "type": "Community",
+        "bio": "💻 Remote work + gigs\n📍 Koramangala\nkorafreelancers.co"
+    },
+    {
+        "username": "blronlinejobs",
+        "posts": 560,
+        "followers": 21000,
+        "following": 190000,
+        "name": "BLR Online Jobs",
+        "type": "Media",
+        "bio": "💼 Hiring in tech daily\n📍 BLR\nblronlinejobs.in"
+    },
+    {
+        "username": "datascience_daily_blr",
+        "posts": 150,
+        "followers": 8800,
+        "following": 140,
+        "name": "DS Daily BLR",
+        "type": "Education",
+        "bio": "📊 ML tricks & resources\n📍 BLR\ndsdailyblr.com"
+    },
+    {
+        "username": "python_koramangala",
+        "posts": 42,
+        "followers": 850,
+        "following": 12,
+        "name": "Python Koramangala",
+        "type": "Community",
+        "bio": "🐍 Weekly Python tasks\n📍 Koramangala\nbit.ly/python-kora"
+    },
+    {
+        "username": "coding_chai_bangalore",
+        "posts": 280,
+        "followers": 10000,
+        "following": 230000,
+        "name": "Coding Chai",
+        "type": "Blog",
+        "bio": "☕ Code + chai\n📍 JP Nagar\ncodingchai.in"
+    },
+    {
+        "username": "blrgitcommunity",
+        "posts": 75,
+        "followers": 3200,
+        "following": 20,
+        "name": "Git Community BLR",
+        "type": "Tech",
+        "bio": "🔧 Git tips & collab sessions\n📍 BLR\ngitblr.dev"
+    },
+    {
+        "username": "indiranagar_startups",
+        "posts": 320,
+        "followers": 12500,
+        "following": 100000,
+        "name": "Indiranagar Startups",
+        "type": "Media",
+        "bio": "🦄 Spotlight on early-stage founders\n📍 Indiranagar\nindiranagarstartups.in"
+    },
+    {
+        "username": "machinelearning_blr",
+        "posts": 210,
+        "followers": 19000,
+        "following": 250000,
+        "name": "Machine Learning BLR",
+        "type": "Tech",
+        "bio": "🤖 ML articles & demos\n📍 BLR\nmlblr.tech"
+    },
+    {
+        "username": "koramangala_script_kiddie",
+        "posts": 55,
+        "followers": 1050,
+        "following": 18,
+        "name": "Script Kiddie Kora",
+        "type": "Personal Blog",
+        "bio": "💻 Learning Python & JS\n📍 Koramangala\n[https://www.google.com/search?q=script+kiddie+kora](https://www.google.com/search?q=script+kiddie+kora)"
+    },
+    {
+        "username": "hsr_dev_buddy",
+        "posts": 120,
+        "followers": 2700,
+        "following": 40,
+        "name": "HSR Dev Buddy",
+        "type": "Community",
+        "bio": "👨‍💻 Peer learning club\n📍 HSR Layout\nhsrdevbuddy.in"
+    },
+    {
+        "username": "blrcloudhackers",
+        "posts": 140,
+        "followers": 7900,
+        "following": 200,
+        "name": "BLR Cloud Hackers",
+        "type": "Tech",
+        "bio": "☁️ AWS | Azure | GCP\n📍 BLR\ncloudhackers.in"
+    },
+    {
+        "username": "techwriter_blr",
+        "posts": 60,
+        "followers": 1900,
+        "following": 50,
+        "name": "BLR Tech Writer",
+        "type": "Writer",
+        "bio": "📝 Tech explainers\n📍 Bangalore\nmedium.com/@blrtechwriter"
+    },
+    {
+        "username": "dev_canteen_koramangala",
+        "posts": 180,
+        "followers": 5400,
+        "following": 120,
+        "name": "Dev Canteen",
+        "type": "Community",
+        "bio": "🍔 Food + code meetups\n📍 Koramangala\ndevcanteen.in"
+    },
+    {
+        "username": "pythonlady_blr",
+        "posts": 70,
+        "followers": 4200,
+        "following": 35,
+        "name": "Python Lady BLR",
+        "type": "Educator",
+        "bio": "🐍 Python + data tutorials\n📍 Indiranagar\npythonlady.in"
+    },
+    {
+        "username": "bangalore_oss",
+        "posts": 250,
+        "followers": 9800,
+        "following": 90,
+        "name": "Bangalore Open Source",
+        "type": "Community",
+        "bio": "🛠️ OSS projects & contributions\n📍 BLR\nossblr.dev"
+    },
+    {
+        "username": "blr_ai_founders",
+        "posts": 85,
+        "followers": 6600,
+        "following": 70,
+        "name": "BLR AI Founders",
+        "type": "Entrepreneur",
+        "bio": "🤖 AI startup builders\n📍 Indiranagar\naifoundersblr.com"
+    },
+    {
+        "username": "coders_of_bangalore",
+        "posts": 300,
+        "followers": 17000,
+        "following": 280000,
+        "name": "Coders of Bangalore",
+        "type": "Community",
+        "bio": "👨‍💻 Showcasing BLR devs\n📍 BLR\ncodersofbangalore.in"
+    },
+    {
+        "username": "dailydev_bangalore",
+        "posts": 180,
+        "followers": 12200,
+        "following": 200000,
+        "name": "Daily Dev Bangalore",
+        "type": "Tech",
+        "bio": "📝 Tips | Tools | Tutorials\n📍 BLR\ndailydevblr.co"
+    },
+    {
+        "username": "bangalore_backend",
+        "posts": 90,
+        "followers": 4800,
+        "following": 60,
+        "name": "BLR Backend Devs",
+        "type": "Tech",
+        "bio": "🔧 Python | Go | Node\n📍 BLR\nbackendblr.tech"
+    },
+    {
+        "username": "ecity_techies",
+        "posts": 140,
+        "followers": 3900,
+        "following": 55,
+        "name": "E-city Techies",
+        "type": "Community",
+        "bio": "💼 Tech park life\n📍 Electronic City\necitytechies.in"
+    },
+    {
+        "username": "fullstack_blr_club",
+        "posts": 110,
+        "followers": 7200,
+        "following": 85,
+        "name": "Fullstack BLR Club",
+        "type": "Community",
+        "bio": "💻 MERN | Python | DevOps\n📍 JP Nagar\nfullstackblr.club"
+    },
+    {
+        "username": "coding_runners_blr",
+        "posts": 100,
+        "followers": 2500,
+        "following": 35,
+        "name": "Coding Runners",
+        "type": "Community",
+        "bio": "🏃‍♂️ Running + coding\n📍 Cubbon Park\ncodingrunners.in"
+    },
+    {
+        "username": "bangalore_engineers_diary",
+        "posts": 270,
+        "followers": 8500,
+        "following": 120,
+        "name": "Engineers Diary BLR",
+        "type": "Blog",
+        "bio": "📘 Life & tech rants\n📍 BLR\nmedium.com/@engineersdiaryblr"
+    }
+]
